@@ -59,7 +59,7 @@ export default function StudentDetail({ id }: StudentDetailProps) {
                 <p><span className="font-medium">โรงเรียน:</span> {portfolio.school}</p>
                 {portfolio.collegeName && <p><span className="font-medium">วิทยาลัย:</span> {portfolio.collegeName}</p>}
                 {portfolio.faculty && <p><span className="font-medium">คณะ:</span> {portfolio.faculty}</p>}
-                <p><span className="font-medium">GPA:</span> {portfolio.gpa}</p>
+                <p><span className="font-medium">gpa:</span> {portfolio.gpa}</p>
                 <p><span className="font-medium">โทรศัพท์:</span> {portfolio.phone}</p>
                 <p><span className="font-medium">ที่อยู่:</span> {portfolio.address}</p>
                 <p><span className="font-medium">ตำบล/อำเภอ/จังหวัด:</span> {portfolio.subdistrict} / {portfolio.district} / {portfolio.province}</p>
